@@ -44,6 +44,8 @@ header > p {
 
 nav {
 	padding: 10px;
+	display: flex;
+	justify-content: flex-start;
 	background-color: var(--android-scenario-color);
 	box-shadow: 0 7px 7px #00000050;
 }
@@ -57,6 +59,16 @@ nav > a {
 	transition-duration: 0.5s;
 }
 
+nav button {
+	height: 100%;
+	font: inherit;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: transparent;
+	border: none;
+	color: inherit;
+}
 nav > a:hover {
 	background-color: var(--android-secondary-color);
 	color: var(--android-scenario-color);
