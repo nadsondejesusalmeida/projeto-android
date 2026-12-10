@@ -12,7 +12,6 @@
 }
 
 body {
-	font-family: var(--primary-font-family);
 	background-color: #C5EBD6;
 }
 
@@ -198,23 +197,4 @@ main aside > ul li::before {
 
 main aside > ul li abbr {
 	text-decoration: none;
-}
-
-footer {
-	padding: 5px;
-	font-size: 0.8em;
-	text-align: center;
-	background-color: var(--android-scenario-color);
-	color: #fff;
-}
-
-footer a {
-	font-weight: bolder;
-	text-decoration: none;
-	color: #fff;
-}
-
-footer a:hover {
-	text-decoration: underline;
-	color: var(--android-secondary-color);
 }
